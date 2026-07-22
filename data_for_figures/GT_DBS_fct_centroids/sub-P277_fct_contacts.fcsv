@@ -1,0 +1,5 @@
+# Markups fiducial file version = 5.8
+# CoordinateSystem = 0
+# columns = id,x,y,z,ow,ox,oy,oz,vis,sel,lock,label,desc,associatedNodeID
+1,7.700,-28.366,-47.043,0,0,0,1,1,1,1,r_fct,elec_type,vtkMRMLScalarVolumeNode2
+2,-11.964,-29.534,-46.445,0,0,0,1,1,1,1,l_fct,elec_type,vtkMRMLScalarVolumeNode2
