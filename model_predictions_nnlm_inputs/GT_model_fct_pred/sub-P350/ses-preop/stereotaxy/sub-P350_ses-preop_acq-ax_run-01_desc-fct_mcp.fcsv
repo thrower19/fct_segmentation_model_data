@@ -1,0 +1,5 @@
+# Markups fiducial file version = 4.11
+# CoordinateSystem = RAS
+# columns = id,x,y,z,ow,ox,oy,oz,vis,sel,lock,label,desc,associatedNodeID
+1,11.26159085817304,-5.947778052379091,-0.3392233101664841,0,0,0,1,1,1,1,r_fct,Predicted Right fct ,vtkMRMLScalarVolumeNode1
+2,-11.622068638771044,-6.095258552775643,-1.342124678113257,0,0,0,1,1,1,1,l_fct,Predicted Left fct,vtkMRMLScalarVolumeNode1
